@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dinat cleaning service</title>
+<meta name="description" content="Trusted local cleaners, plant-based products, and a 24-hour re-clean guarantee. Get an instant quote for your home today." />
+<meta property="og:title" content="Lumen & Co — Cleaning that cares" />
+<meta property="og:description" content="Eco-friendly home cleaning with honest pricing. Book in 60 seconds." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="container nav-inner">
+    <img src="assets/download.png" class="branding" alt="">  
+    <nav class="nav-links" id="navLinks">
+      <a href="#services">Services</a>
+      <a href="#process">How it works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#reviews">Reviews</a>
+    </nav>
+    <a href="#book" class="btn btn-dark hide-mobile">Book a clean</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="bubbles" aria-hidden="true">
+    <span class="bubble" style="--s:80px;top:10%;left:8%;--d:0s"></span>
+    <span class="bubble" style="--s:36px;top:30%;left:20%;--d:1.2s"></span>
+    <span class="bubble" style="--s:120px;top:60%;left:5%;--d:2.4s"></span>
+    <span class="bubble" style="--s:56px;top:20%;left:85%;--d:.8s"></span>
+    <span class="bubble" style="--s:90px;top:70%;left:78%;--d:3s"></span>
+    <span class="bubble" style="--s:28px;top:45%;left:92%;--d:1.8s"></span>
+  </div>
+  <div class="container hero-grid">
+    <div class="hero-copy reveal">
+      <span class="pill"><span class="dot"></span> Now booking in your area</span>
+      <h1>A cleaner home,<br /><em>effortlessly</em> yours.</h1>
+      <p class="lead">Trusted local cleaners, eco friendly products, and a spotless results booked in 60 seconds, guaranteed in writing.</p>
+      <div class="cta-row">
+        <a href="#book" class="btn btn-primary">Get instant quote →</a>
+        <a href="#services" class="btn-link">Browse services</a>
+      </div>
+      <div class="social-proof">
+        <div class="avatars">
+          <span style="background:oklch(.74 .10 160)"></span>
+          <span style="background:oklch(.78 .12 180)"></span>
+          <span style="background:oklch(.82 .14 200)"></span>
+          <span style="background:oklch(.86 .16 220)"></span>
+        </div>
+        <div>
+          <div class="stars">★★★★★</div>
+          <p class="muted xs">4.9 from 2,400+ happy homes</p>
+        </div>
+      </div>
+    </div>
+    <div class="hero-media reveal">
+      <div class="hero-img"><img src="assets/hero-room.jpg" alt="Sunlit clean living room" /></div>
+      <div class="float-card float-stat">
+        <div class="big-num">12,408</div>
+        <p class="xs muted">Homes sparkling clean this year</p>
+      </div>
+      <div class="float-card float-eco">
+        <p class="strong">100% eco</p>
+        <p class="xs">Plant based products</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <p class="eyebrow">Services</p>
+        <h2>Pick a clean. We bring the sparkle.</h2>
+      </div>
+      <p class="muted small">Every service is fully insured, background checked, and backed by our 24 hour reclean promise.</p>
+    </div>
+    <div class="grid-3" id="servicesGrid"></div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process" class="section soft">
+  <div class="container process-grid">
+    <div class="process-left">
+      <p class="eyebrow">How it works</p>
+      <h2>Booking that feels like a deep breath.</h2>
+      <p class="muted">No phone tag. No surprise fees. Just a clean home and your evening back.</p>
+      <div class="process-img"><img src="assets/supplies.jpg" alt="Eco cleaning supplies" /></div>
+    </div>
+    <ol class="steps" id="stepsList"></ol>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing" class="section">
+  <div class="container">
+    <div class="section-head center">
+      <div>
+        <p class="eyebrow">Pricing</p>
+        <h2>Honest pricing. No surprises.</h2>
+        <p class="muted">Pick your home size prices update live.</p>
+      </div>
+    </div>
+    <div class="size-picker" id="sizePicker"></div>
+    <div class="grid-3" id="pricingGrid"></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews" class="section soft">
+  <div class="container reviews-grid">
+    <div class="reviews-img"><img src="assets/cleaner.jpg" alt="Friendly professional cleaner" /></div>
+    <div>
+      <p class="eyebrow">Reviews</p>
+      <h2>Loved by homes from coast to coast.</h2>
+      <div class="reviews-list" id="reviewsList"></div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FOOTER -->
+<section id="book" class="cta-footer">
+  <div class="container cta-inner">
+    <h2>Ready for a home that feels brand new?</h2>
+    <p class="muted">Instant quote. No credit card. Same week slots in most neighborhoods.</p>
+    <form class="cta-form" onsubmit="event.preventDefault(); alert('Thanks! We will be in touch shortly.');">
+      <input type="email" placeholder="you@email.com" required />
+      <button class="btn btn-primary" type="submit">Get a quote →</button>
+    </form>
+    <p class="xs muted">© <span id="year"></span> Dinat & Co. Cleaning that cares.</p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
